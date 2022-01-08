@@ -3,7 +3,8 @@
 
 | Name | Address  | Hobbies  | Contact  | Photo  |
 |----|----|----|----|----|
-|Avinash Chavan| Bhagyanagar Belgaum| Watching Anime, Gaming| 9035125258|
+|Avinash Chavan| Bhagyanagar Belgaum| Watching Anime, Gaming| 9035125258|![](https://github.com/F2-EXPLORATION-GROUP/F2/blob/main/AVI.jpg)
+
 
 
 
