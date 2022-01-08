@@ -5,7 +5,7 @@
 |----|----|----|----|----|
 |Avinash Chavan| Avinash Chavan, Bhagyanagar, Belgaum-590006| Watching Anime, Gaming| 9035125258|![](https://github.com/F2-EXPLORATION-GROUP/F2/blob/main/AVI.jpg)
 |Naveen Kittali| Naveen Kittali, Sindagi Road, Indi-586209| Riding, Playing( Cricket, Kho-Kho), Adventures Trips| 7022868058|![](https://github.com/F2-EXPLORATION-GROUP/F2/blob/main/NAVEEN.jpg) 
-|Rajat Mangalwedhe| Rajat Mangalwedhe, Subhash Chandra Nagar, Belgaum-590006| Sketching| 6366112233|
+|Rajat Mangalwedhe| Rajat Mangalwedhe, Subhash Chandra Nagar, Belgaum-590006| Sketching| 6366112233| ![](https://github.com/F2-EXPLORATION-GROUP/F2/blob/main/RAJAT.jpg)
 
 
 
